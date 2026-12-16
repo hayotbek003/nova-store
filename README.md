@@ -1,8 +1,16 @@
-# NØVA STORE — demo
+# NØVA STORE
 
-Responsive static storefront demo for Netlify deployment.
+Responsive static storefront demo published through Netlify from this repository.
 
-This is a visual demo only: product cards and cart counter are client-side; checkout, database, authentication, Click/Payme processing, and AI chat are not connected.
+## Included
+- Responsive Russian-language storefront
+- Product catalog with category filters, search and sorting
+- Browser-local cart (localStorage)
+- Checkout form that exports a local demo-order text file
+- Rule-based FAQ assistant (no external API)
 
-## Deploy on Netlify
-Import this GitHub repository. Build command: leave empty. Publish directory: `.`.
+## Important limitations
+This is still a front-end demo. The sample product names/prices are placeholders and must be replaced with the seller's real inventory. Checkout does not transmit orders to the seller. Click and Payme are display-only options and do not accept payments. Delivery, authentication, database, admin panel and real AI are not connected.
+
+## Netlify
+Import this repository. Build command: leave empty. Publish directory: `.`.
