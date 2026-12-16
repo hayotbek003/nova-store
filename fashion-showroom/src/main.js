@@ -7,7 +7,7 @@ const products=[
 {id:3,name:'Court Low Forest',cat:'shoes',label:'ОБУВЬ',desc:'Низкие кроссовки с контрастной подошвой.',price:699000,colors:[['Forest','#315542'],['Red','#b52e2e'],['Black','#252622']],emoji:'👟'},
 {id:4,name:'Studio Runner',cat:'shoes',label:'ОБУВЬ',desc:'Лёгкие кроссовки для повседневного движения.',price:749000,colors:[['Stone','#c5bca9'],['Blue','#456a9c'],['Green','#456b50']],emoji:'🥾'},
 {id:5,name:'Oversized Grey Hoodie',cat:'clothing',label:'НОВИНКА · ОДЕЖДА',desc:'Серое худи свободного кроя с высоким воротом, молнией и объёмными рукавами.',price:499000,colors:[['Heather Grey','#aaa9a5']],emoji:'🧥',image:'/hoodie.webp'}];
-let active=products[4],color=0,bag=0,size='M';const $=s=>document.querySelector(s),fmt=n=>new Intl.NumberFormat('ru-RU').format(n);
+let active=products[0],color=0,bag=0,size='M';const $=s=>document.querySelector(s),fmt=n=>new Intl.NumberFormat('ru-RU').format(n);
 const scene=new THREE.Scene();scene.background=new THREE.Color('#292a23');const camera=new THREE.PerspectiveCamera(35,1,.1,100);camera.position.set(0,2.6,8);camera.lookAt(0,1.5,0);
 const canvas=$('#view'), zoomPanel=$('#view-zoom'), fallback=$('#view-fallback');
 let renderer, hoodieView;
